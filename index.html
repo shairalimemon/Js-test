@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JS Quiz Test </title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>JavaScript Quiz Test 1</h1>
+
+  <div class="container">
+
+    <!-- TASK 1 -->
+    <div class="card">
+      <h2>Task 1 - Sum of Array</h2>
+
+      <input type="text" id="sumArray" placeholder="Arrays number [1,2,3,4]">
+
+      <button onclick="findSum()">Find Sum</button>
+
+      <div class="result" id="sumResult"></div>
+    </div>
+
+    <!-- TASK 2 -->
+    <div class="card">
+      <h2>Task 2 - Average of Array</h2>
+
+      <input type="text" id="avgArray" placeholder="Arrays number [1,2,3,4]">
+
+      <button onclick="findAverage()">Find Average</button>
+
+      <div class="result" id="avgResult"></div>
+    </div>
+
+    <!-- TASK 3 -->
+    <div class="card">
+      <h2>Task 3 - Login System</h2>
+
+      <input type="text" id="username" placeholder="Enter Username">
+
+      <input type="password" id="password" placeholder="Enter Password">
+
+      <button onclick="loginSystem()">Login</button>
+
+      <div class="result" id="loginResult"></div>
+    </div>
+
+    <!-- TASK 4 -->
+    <div class="card">
+      <h2>Task 4 - Discount Calculator</h2>
+
+      <input type="number" id="amount" placeholder="Enter Shopping Amount">
+
+      <button onclick="calculateDiscount()">Calculate Discount</button>
+
+      <div class="result" id="discountResult"></div>
+    </div>
+
+  </div>
+
+  <script src="test.js"></script>
+
+</body>
+</html>
